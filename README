@@ -1,0 +1,23 @@
+
+## About The Project
+
+* Uses DOM to create and alter squares on the page seemlessly.
+* Customized experience as the user can select the amount of squares they wish to use as a sketchpad.
+* Catches value errors and caps user input to 100 squares for performance.
+
+## Built With
+
+* HTML
+* CSS
+* JavaScript
+---
+
+## Getting Started
+
+Follow these simple steps to set up a local development copy.
+
+1. Copy the script/repository and paste it into your preferred code editor.
+2. Ensure all needed scripts and packages are installed.
+3. Run the HTML and enjoy!
+
+---

@@ -1,0 +1,25 @@
+body { 
+  overflow: hidden; 
+  height: 100vh;   
+  flex-direction: row; 
+} 
+
+#container { 
+  width: 960px; 
+  height: 960px; 
+  display: flex; 
+  flex-wrap: wrap; 
+  box-sizing: border-box; 
+  justify-content: flex-start; 
+  display: flex;  
+} 
+
+* { 
+  box-sizing: border-box; 
+} 
+
+.griditem { 
+  background-color: white; 
+  border: 1px solid black; 
+} 
+
